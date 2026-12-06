@@ -488,15 +488,25 @@
   .beleg .kf-was span { font-size:14px; }
 </style>
 
+<style>
+ .rb-wer{font-size:13.5px;font-weight:600;letter-spacing:.02em;color:#8A8A8A;
+         margin:-4px 0 10px}
+ .kk-aufruf{margin:26px 0 22px;padding:26px 28px;border-radius:18px;background:#141414;color:#fff;
+            display:flex;gap:26px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+ .kk-aufruf-text{flex:1 1 380px}
+ .kk-aufruf-text b{display:block;font-size:23px;line-height:1.22;letter-spacing:-.02em;margin-bottom:9px}
+ .kk-aufruf-text span{display:block;font-size:15.5px;line-height:1.55;color:#D4D4D4}
+ .kk-aufruf-btn{flex:0 0 auto;background:#F5D800;color:#141414;font-weight:800;font-size:16px;
+                padding:15px 24px;border-radius:11px;text-decoration:none;white-space:nowrap}
+ .kk-aufruf-btn:hover{background:#fff}
+ @media (max-width:640px){ .kk-aufruf{padding:21px 20px} .kk-aufruf-text b{font-size:20px}
+                           .kk-aufruf-btn{width:100%;text-align:center} }
+</style>
 </head>
 <body>
-<div style="background:#C9A227;color:#2D2A26;font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;
-font-size:14px;font-weight:700;text-align:center;padding:10px 20px;line-height:1.5">
-ENTWURF vom 20. November 2026 · Noch nicht veröffentlicht · Alles gelb Markierte wird nach dem 5. Dezember eingesetzt
-</div>
 
 <!--
-  RUECKBLICK KIEZFONDS, Entwurf vom 20.11.2026.
+  RUECKBLICK KIEZFONDS, gefuellt am 06.12.2026.
   Geht am 6. oder 7. Dezember 2026 als kiezfonds.html live und ersetzt den Aufruf.
 
   VORHER EINSETZEN, alles gelb markiert im Text:
@@ -547,28 +557,32 @@ ENTWURF vom 20. November 2026 · Noch nicht veröffentlicht · Alles gelb Markie
     <h2>Die Projekte, <span class="red">die der Kiez gewählt hat.</span></h2>
 
     <div class="rb-projekt">
-      <div class="betrag">[[Betrag 1]] €</div>
-      <h3>[[Name des Projekts 1]]</h3>
-      <p>[[Zwei Sätze: was mit dem Geld passiert.]]</p>
-      <p style="margin-top:8px;color:var(--ink-soft)"><b>Zu sehen:</b> [[wann und wo man es im Kiez erleben kann]]</p>
+      <div class="betrag">500 €</div>
+      <h3>SchöneVibes Kollektiv e.&nbsp;V.</h3>
+      <div class="rb-wer">Eingereicht von Marco</div>
+      <p>Das Geld geht in die Honorare der Künstlerinnen und Künstler und in die Kinderbetreuung, damit beim Programm auch die Eltern zuhören können.</p>
+      <p style="margin-top:8px;color:var(--ink-soft)"><b>Zu sehen:</b> 2027. Wir berichten, sobald es losgeht.</p>
     </div>
 
     <div class="rb-projekt">
-      <div class="betrag">[[Betrag 2]] €</div>
-      <h3>[[Name des Projekts 2]]</h3>
-      <p>[[Zwei Sätze: was mit dem Geld passiert.]]</p>
-      <p style="margin-top:8px;color:var(--ink-soft)"><b>Zu sehen:</b> [[wann und wo man es im Kiez erleben kann]]</p>
+      <div class="betrag">500 €</div>
+      <h3>Novilla-Garten-Renovierung</h3>
+      <div class="rb-wer">Eingereicht von Frauke, Moving Poets e. V.</div>
+      <p>Die Gartenmöbel der Novilla werden wieder aufgebaut. Das Geld ist für das Material, für Europaletten, Holzlasur und Schleifpapier. Repariert und gebaut wird ehrenamtlich, von den Moving Poets selbst.</p>
+      <p style="margin-top:8px;color:var(--ink-soft)"><b>Zu sehen:</b> 2027. Wir berichten, sobald es losgeht.</p>
     </div>
 
     <div class="rb-projekt">
-      <div class="betrag">[[Betrag 3]] €</div>
-      <h3>[[Name des Projekts 3]]</h3>
-      <p>[[Zwei Sätze: was mit dem Geld passiert.]]</p>
-      <p style="margin-top:8px;color:var(--ink-soft)"><b>Zu sehen:</b> [[wann und wo man es im Kiez erleben kann]]</p>
+      <div class="betrag">250 €</div>
+      <h3>Familien- und Kiezflohmarkt an der „Alten Kita“</h3>
+      <div class="rb-wer">Eingereicht von Tobias</div>
+      <p>Der Flohmarkt ist beim ersten Kita-Flohmarkt in der Kita Nefeli entstanden und soll weitergehen.</p>
+      <p style="margin-top:8px;color:var(--ink-soft)"><b>Zu sehen:</b> 2027. Wir berichten, sobald es losgeht.</p>
     </div>
 
     <p style="margin-top:14px;color:var(--ink-soft)">
-      <span class="platz">Wenn es nur ein oder zwei Projekte sind: die übrigen Kästen löschen.</span>
+      Beantragt waren 600&nbsp;€, 600&nbsp;€ und 250&nbsp;€, zusammen 1.450&nbsp;€.
+      Bewilligt wurden 1.250&nbsp;€.
     </p>
   </section>
 
@@ -577,14 +591,14 @@ ENTWURF vom 20. November 2026 · Noch nicht veröffentlicht · Alles gelb Markie
     <h2>Was hereinkam, <span class="red">was es kostete, was blieb.</span></h2>
     <p class="sub">
       Wir haben im Aufruf versprochen, keine feste Quote zu nennen, sondern die Zahlen.
-      Hier sind sie, Stand [[Datum]].
+      Hier sind sie, Stand 5. Dezember 2026.
     </p>
     <div class="zahlen">
-      <div class="zahl"><b>[[… €]]</b><small>Einnahmen Kartenverkauf</small></div>
-      <div class="zahl"><b>[[… €]]</b><small>Kosten der Karte</small></div>
-      <div class="zahl"><b>[[… €]]</b><small>im Kiezfonds</small></div>
-      <div class="zahl heraus"><b>[[… €]]</b><small>ausgeschüttet</small></div>
-      <div class="zahl"><b>[[… €]]</b><small>bleibt im Fonds</small></div>
+      <div class="zahl"><b>1.421 €</b><small>aus dem Kartenverkauf, die Hälfte der Einnahmen</small></div>
+      <div class="zahl"><b>628 €</b><small>sonstige Einnahmen</small></div>
+      <div class="zahl"><b>2.049 €</b><small>im Kiezfonds</small></div>
+      <div class="zahl heraus"><b>1.250 €</b><small>ausgeschüttet</small></div>
+      <div class="zahl"><b>799 €</b><small>bleibt im Fonds</small></div>
     </div>
     <p style="margin-top:14px;color:var(--ink-soft)">
       Die Karte war bis zum 31. Dezember 2026 gültig. Was danach noch hereinkam, bleibt im
@@ -599,7 +613,8 @@ ENTWURF vom 20. November 2026 · Noch nicht veröffentlicht · Alles gelb Markie
       <p style="margin-top:12px">
         Alle Bewerbungen wurden vorgestellt und gemeinsam beraten. Abgestimmt haben die
         Besitzerinnen und Besitzer einer KiezKarte und die Partnerbetriebe.
-        <b>[[Zahl]] Menschen</b> waren an dem Abend da, <b>[[Zahl]]</b> haben abgestimmt.
+        <b>30 Menschen</b> waren an dem Abend da, <b>14</b> davon mit einer KiezKarte.
+        Jede der drei Summen wurde <b>einstimmig</b> beschlossen.
         Das Ergebnis der Abstimmung war die Empfehlung an den Vorstand des Industriesalons,
         der den Beschluss noch am selben Abend gefasst und öffentlich bekannt gegeben hat.
       </p>
@@ -610,12 +625,13 @@ ENTWURF vom 20. November 2026 · Noch nicht veröffentlicht · Alles gelb Markie
     <div class="eyebrow">Der Abend</div>
     <h2>Die Benefit-Xmas-Party, <span class="red">5. Dezember 2026.</span></h2>
     <div class="fotos">
-      <div class="foto"><span class="platz">[[Foto 1 → fest/fest-1.jpg]]</span></div>
-      <div class="foto"><span class="platz">[[Foto 2 → fest/fest-2.jpg]]</span></div>
-      <div class="foto"><span class="platz">[[Foto 3 → fest/fest-3.jpg]]</span></div>
+      <div class="foto"><img src="fest/fest-1.jpg" alt="Dirk Sarnoch erklärt vor der Leinwand den Kiezfonds"></div>
+      <div class="foto"><img src="fest/fest-2.jpg" alt="Frauke stellt am Mikrofon den Antrag der Moving Poets vor, dahinter die Zahlen des Kiezfonds"></div>
+      <div class="foto"><img src="fest/fest-3.jpg" alt="Sabine Raacke an der Harfe und Stephan Groß an der Gitarre spielen im Industriesalon"></div>
+      <div class="foto"><img src="fest/fest-4.jpg" alt="Gäste an einem der roten Tische hören zu"></div>
     </div>
     <p style="margin-top:12px;color:var(--ink-mute);font-size:14px">
-      Fotos: [[Name]] · © [[Name]] 2026
+      Fotos: © Burmeister 2026
     </p>
   </section>
 
@@ -626,57 +642,80 @@ ENTWURF vom 20. November 2026 · Noch nicht veröffentlicht · Alles gelb Markie
       Der Abend war mehr als die Vergabe. Hier steht, was gelaufen ist, damit auch die
       nachlesen können, die nicht dabei waren.
     </p>
-    <div class="kf-leiter" style="margin-top:18px">
+        <div class="kf-leiter" style="margin-top:18px">
 
       <div class="kf-schritt">
-        <div class="kf-wann">19.00 Uhr</div>
-        <div class="kf-was"><b>Ankommen</b><span>Musik, Glühwein, die Karten lagen bereit.</span></div>
+        <div class="kf-wann">zu Beginn</div>
+        <div class="kf-was"><b>Begrüßung und ein kurzer Rückblick auf die Entstehung</b><span>Wie aus den Jurypreisen der Futura Biennale 2025 die Schöneweider KiezKarte geworden ist. Klaus Burmeister.</span></div>
       </div>
 
       <div class="kf-schritt">
-        <div class="kf-wann">19.20 Uhr</div>
-        <div class="kf-was"><b>Der Kiezfonds</b><span>Die Bewerbungen, die Beratung, die Abstimmung und die Bekanntgabe. <a class="kk-link" href="#projekte">Die Projekte →</a></span></div>
+        <div class="kf-wann">danach</div>
+        <div class="kf-was"><b>Kiezfondsbericht und Ausblick 2027</b><span>Was im Testjahr hereingekommen ist, was es gekostet hat und was 2027 anders wird. Dirk Sarnoch.</span></div>
       </div>
 
       <div class="kf-schritt">
-        <div class="kf-wann">[[Uhrzeit]]</div>
-        <div class="kf-was"><b>Danke an alle Partner</b><span>Der Clip mit allen zwanzig Betrieben, danach das gemeinsame Foto.</span></div>
+        <div class="kf-wann">danach</div>
+        <div class="kf-was"><b>Die drei Anträge und die Abstimmung</b><span>Jeder Antrag wurde vorgestellt und gemeinsam beraten, dann wurde abgestimmt. Dirk Sarnoch. <a class="kk-link" href="#projekte">Die Projekte →</a></span></div>
       </div>
 
       <div class="kf-schritt">
-        <div class="kf-wann">[[Uhrzeit]]</div>
-        <div class="kf-was"><b>Die 1. Art-Kiez-Auktion</b><span>[[Wie viele Werke, was kam zusammen, wohin ging der Erlös.]]</span></div>
+        <div class="kf-wann">Pause</div>
+        <div class="kf-was"><b>Pause</b><span>&nbsp;</span></div>
       </div>
 
       <div class="kf-schritt">
-        <div class="kf-wann">[[Uhrzeit]]</div>
-        <div class="kf-was"><b>Das Schöneweider KiezQuiz</b><span>Fünfzehn Fragen über Schöneweide, zehn Minuten. [[Wie viele haben mitgemacht, wer hat gewonnen.]]</span></div>
+        <div class="kf-wann">danach</div>
+        <div class="kf-was"><b>Konzert</b><span>Das Klangtrio, an diesem Abend zu zweit: Sabine Raacke an der Harfe und Stephan Groß an der Gitarre. Zu dritt spielen sie mit Ralf Raacke am Didgeridoo.</span></div>
       </div>
 
       <div class="kf-schritt">
-        <div class="kf-wann">[[Uhrzeit]]</div>
-        <div class="kf-was"><b>Musik</b><span>[[Wer gespielt hat.]]</span></div>
+        <div class="kf-wann">danach</div>
+        <div class="kf-was"><b>Versteigerung</b><span>[[Wie viele Werke, was kam zusammen, wohin ging der Erlös.]]</span></div>
       </div>
 
       <div class="kf-schritt">
-        <div class="kf-wann">[[Uhrzeit]]</div>
-        <div class="kf-was"><b>[[Weiterer Programmpunkt]]</b><span>[[Ein Satz dazu.]]</span></div>
+        <div class="kf-wann">zum Schluss</div>
+        <div class="kf-was"><b>Ausklang</b><span>&nbsp;</span></div>
       </div>
 
     </div>
     <p style="margin-top:14px;color:var(--ink-soft)">
-      <span class="platz">Zeilen, die es nicht gab, löschen. Was fehlt, ergänzen.</span>
+      Der Abend ist anders gelaufen als das gedruckte Programm. Hier steht, was wirklich war.
     </p>
+  </section>
+
+  <section class="section">
+    <div class="kf-box">
+      <div class="eyebrow">Die Musik</div>
+      <h3>Danke für das Abtauchen in faszinierende Klangwelten.</h3>
+      <p style="margin-top:12px">
+        An diesem Abend spielten <b>Sabine Raacke</b> an der Harfe und <b>Stephan Groß</b>
+        an der Gitarre, als <b>Klangtrio</b> zu zweit. Zu dritt sind sie mit Ralf Raacke
+        am Didgeridoo unterwegs. Der Mitschnitt vom 5. Dezember 2026 liegt unter unserem
+        Clip über die KiezKarte, mit freundlicher Erlaubnis der beiden.
+        <a class="kk-link" href="https://www.instagram.com/stephanernstgross/" target="_blank" rel="noopener">Stephan Groß auf Instagram →</a>
+      </p>
+    </div>
   </section>
 
   <section class="section manifest">
     <div class="eyebrow">Wie es weitergeht</div>
     <h2>2027 wird <span class="red">nicht mehr getestet.</span></h2>
     <p class="sub">
-      Die KiezKarte 2027 ist da, und der nächste Aufruf für den Kiezfonds startet am
-      [[Termin]]. Diesmal mit Vorlauf, mit Frist und mit einer öffentlichen Entscheidung,
-      die an das Fest der Demokratie oder das Brückenfest gekoppelt ist.
+      Die KiezKarte 2027 ist da. Der nächste Aufruf für den Kiezfonds ist nach Ostern
+      geplant, den Termin geben wir im Newsletter bekannt. Diesmal mit Vorlauf, mit Frist
+      und mit einer öffentlichen Entscheidung.
     </p>
+    <div class="kk-aufruf">
+      <div class="kk-aufruf-text">
+        <b>Der Kiez braucht uns. Hol dir die KiezKarte 2027.</b>
+        <span>Jede Karte füllt den Fonds für das nächste Jahr. Die Hälfte der Einnahmen
+        geht zurück in den Kiez, an Projekte, über die wieder öffentlich entschieden wird.
+        2026 waren es 1.250 € für drei Projekte. 2027 sollen es mehr werden.</span>
+      </div>
+      <a class="kk-aufruf-btn" href="index.html#kaufen">KiezKarte 2027 sichern →</a>
+    </div>
     <a class="kf-zurueck" href="index.html">← Zur Schöneweider KiezKarte</a>
   </section>
 
@@ -685,8 +724,7 @@ ENTWURF vom 20. November 2026 · Noch nicht veröffentlicht · Alles gelb Markie
       <div class="eyebrow">Danke</div>
       <h3>An die Partnerbetriebe.</h3>
       <p style="margin-top:12px">
-        Zwanzig Betriebe in Nieder- und Oberschöneweide haben die KiezKarte im Testjahr
-        getragen. Ohne ihre Rabatte gäbe es die Karte nicht, und ohne die Karte gäbe es
+        Einundzwanzig Betriebe in Nieder- und Oberschöneweide tragen die KiezKarte. Ohne ihre Rabatte gäbe es die Karte nicht, und ohne die Karte gäbe es
         diesen Fonds nicht. <a class="kk-link" href="index.html#partner">Alle Partner ansehen →</a>
       </p>
     </div>
