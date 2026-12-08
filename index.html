@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Schöneweider KiezKarte — Schöneweide nimmt es selbst in die Hand.</title>
-<meta name="description" content="Mit der Schöneweider KiezKarte unterstützt du lokale Betriebe und Kulturprojekte in Ober- und Niederschöneweide — und sparst dabei selbst. Seit 2. November 25 € fürs Restjahr statt 49 €, gültig bis 31.12.2026.">
+<meta name="description" content="Mit der Schöneweider KiezKarte unterstützt du lokale Betriebe und Kulturprojekte in Ober- und Niederschöneweide — und sparst dabei selbst. Die Karte 2027 kostet 95 € und gilt bis 31.12.2027.">
 <meta property="og:title" content="Schöneweider KiezKarte">
 <meta property="og:description" content="Einkaufen · Sparen · Kiez stärken. Deine Karte für Schöneweide — ab 4. Juli 2026.">
 <meta property="og:type" content="website">
@@ -451,6 +451,64 @@
   .aufrufbox h3 .red { color: var(--red); }
   .xmas-box p a { color:#fff; text-decoration:underline; font-weight:800; white-space:nowrap; }
   .xmas-box p a:hover { color:#FFDFA0; }
+
+  /* Ankündigung des Films */
+  .fa { margin: 0 auto; }
+  .fa-band { background:#141414; border-radius:18px; overflow:hidden; position:relative;
+    display:block; text-decoration:none; color:#fff; }
+  .fa-band video, .fa-band img.vorschau { width:100%; display:block; opacity:.62;
+    filter:saturate(1.05); }
+  .fa-text { position:absolute; inset:auto 0 0 0; padding:30px 34px;
+    background:linear-gradient(to top, rgba(10,10,10,.92) 30%, rgba(10,10,10,0)); }
+  .fa-marke { font:800 11.5px/1 system-ui,sans-serif; letter-spacing:.24em;
+    text-transform:uppercase; color:#F7991C; }
+  .fa-text h3 { margin:9px 0 6px; font-size:clamp(24px,3.4vw,38px); line-height:1.1;
+    letter-spacing:-.025em; font-weight:800; color:#fff; }
+  .fa-text p { margin:0; font-size:16px; line-height:1.5; color:#D8D4CC; max-width:620px; }
+  .fa-knopf { display:inline-flex; align-items:center; gap:9px; margin-top:16px;
+    background:var(--red); color:#fff; border-radius:999px; padding:12px 22px;
+    font-weight:800; font-size:15px; }
+  .fa-spiel { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
+    width:86px; height:86px; border-radius:50%; background:rgba(215,46,31,.94);
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 10px 36px rgba(0,0,0,.45); }
+  .fa-spiel::after { content:""; border-left:26px solid #fff; border-top:16px solid transparent;
+    border-bottom:16px solid transparent; margin-left:7px; }
+  .fa-dauer { position:absolute; top:18px; right:20px; background:rgba(0,0,0,.6);
+    color:#fff; border-radius:999px; padding:6px 13px; font:700 12.5px/1 system-ui,sans-serif;
+    letter-spacing:.04em; }
+
+  /* Variante B, Filmstreifen */
+  .fa-streifen { display:grid; grid-template-columns:repeat(4,1fr); gap:3px;
+    background:#141414; padding:14px 3px; border-radius:16px 16px 0 0; }
+  .fa-streifen img { width:100%; display:block; }
+  .fa-strunten { background:#141414; border-radius:0 0 16px 16px; padding:24px 30px 28px; }
+
+  /* Variante C, zweispaltig */
+  .fa-zwei { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);
+    gap:0; background:#141414; border-radius:18px; overflow:hidden; }
+  .fa-zwei img { width:100%; height:100%; object-fit:cover; display:block; }
+  .fa-zwei .seite { padding:36px 38px; display:flex; flex-direction:column; justify-content:center; }
+  .fa-zwei h3 { margin:10px 0 8px; font-size:clamp(23px,2.6vw,33px); line-height:1.12;
+    letter-spacing:-.025em; font-weight:800; color:#fff; }
+  .fa-zwei p { margin:0; font-size:15.5px; line-height:1.55; color:#D8D4CC; }
+  @media (max-width:760px){ .fa-zwei{grid-template-columns:1fr} .fa-streifen{grid-template-columns:repeat(2,1fr)} }
+
+  /* Variante A, laufendes Kinoband */
+  .fa-kino { display:block; text-decoration:none; background:#141414; border-radius:18px;
+    overflow:hidden; }
+  .fa-fenster { display:block; position:relative; height:clamp(190px,26vw,330px);
+    overflow:hidden; }
+  .fa-fenster video, .fa-fenster img { width:100%; height:100%; object-fit:cover;
+    object-position:center 38%; display:block; }
+  .fa-unten { display:block; padding:26px 32px 30px; }
+  .fa-unten h3 { margin:9px 0 6px; font-size:clamp(24px,3.2vw,35px); line-height:1.12;
+    letter-spacing:-.025em; font-weight:800; color:#fff; }
+  .fa-unten p { margin:0; font-size:16px; line-height:1.5; color:#D8D4CC; max-width:640px; }
+
+  /* Wer keine Bewegung mag, bekommt das Standbild */
+  @media (prefers-reduced-motion: reduce) { .fa-fenster video { display:none; }
+    .fa-fenster .ersatz { display:block !important; } }
 </style>
 </head>
 <body>
@@ -460,8 +518,8 @@
 <!-- ANKÜNDIGUNG: neuer Preis -->
 <a class="preisband" href="#kaufen">
   <span class="preisband-inner">
-    <span class="pb-marke">Neuer Preis</span>
-    <span class="pb-text">Fürs Restjahr nur noch <span class="pb-paar"><b>25&nbsp;€</b> <span class="altpreis">49&nbsp;€</span></span>, gültig bis 31.12.2026.</span>
+    <span class="pb-marke">Karte 2027</span>
+    <span class="pb-text">Ab sofort zu haben, <span class="pb-paar"><b>95&nbsp;€</b></span> für das ganze Jahr, gültig bis 31.12.2027.</span>
     <span class="pb-btn">Karte sichern →</span>
   </span>
 </a>
@@ -469,9 +527,9 @@
 <!-- ANKÜNDIGUNG: Aufruf Kiezfonds -->
 <a class="aufrufband" href="kiezfonds.html">
   <span class="aufrufband-inner">
-    <span class="ab-marke">Aufruf</span>
-    <span>Der Kiezfonds vergibt mindestens <b>1.347,50&nbsp;€</b> an Kulturprojekte im Kiez. Bewerbungsschluss <b>3.&nbsp;Dezember</b>.</span>
-    <span class="ab-btn">Jetzt bewerben →</span>
+    <span class="ab-marke">Entschieden</span>
+    <span>Der Kiezfonds fördert <b>drei Projekte</b> im Kiez. Entschieden am 5. Dezember, öffentlich im Industriesalon.</span>
+    <span class="ab-btn">Zum Rückblick →</span>
   </span>
 </a>
 
@@ -484,6 +542,7 @@
       <img class="logo-werk" src="werk116_logo.png" alt="WERK 116">
     </div>
     <nav class="topbar-nav">
+      <a class="topbar-link" href="film/">Film</a>
       <a class="topbar-link" href="kiezfonds.html">Kiezfonds</a>
       <a class="topbar-cta" href="#partner">Unsere Kiez-Partner →</a>
     </nav>
@@ -494,26 +553,25 @@
     <div class="hero-badge">
       <img src="jurypreis_badge.png" alt="Jurypreis 1. Schöneweider Zukunftspreise, Futura Biennale 2025">
     </div>
-    <div class="eyebrow">Schöneweider KiezKarte · Pilotphase 2026</div>
+    <div class="eyebrow">Schöneweider KiezKarte · Jahreskarte 2027</div>
     <h1>Schöneweide nimmt es <span class="red">selbst in die Hand.</span></h1>
     <p class="sub">
       Mit der KiezKarte unterstützt du <b>Kultur- und soziale Projekte</b> in Ober- und
       Niederschöneweide und die <b>lokalen Betriebe</b>. Du sparst dabei und stärkst den Kiez.
     </p>
     <div class="hero-cta-row">
-      <a class="btn-primary" href="#kaufen">Karte sichern — 25 €</a>
+      <a class="btn-primary" href="#kaufen">Karte sichern, 95 €</a>
       <a class="btn-ghost" href="#partner">Wo du sparst</a>
     </div>
     <div class="hero-preis">
-      <span class="hp-alt">49 €</span>
-      <span class="hp-neu">25 €</span>
-      <span class="hp-note">Preis fürs Restjahr, seit 2. November</span>
+      <span class="hp-neu">95 €</span>
+      <span class="hp-note">für das ganze Jahr 2027</span>
     </div>
     <div class="hero-card-wrap">
-      <img class="hero-card" src="kiezkarte.png" alt="Die Schöneweider KiezKarte 2026 mit Kaisersteg-Motiv — Einkaufen, Sparen, Kiez stärken">
+      <img class="hero-card" src="kiezkarte_2027.png" alt="Die Schöneweider KiezKarte 2027 mit Kaisersteg-Motiv — Einkaufen, Sparen, Kiez stärken">
     </div>
     <div class="hero-meta">
-      <b>25 €</b> · gültig bis 31.12.2026 · Pilotstart 4. Juli 2026 zum Brückenfest
+      <b>95 €</b> · gültig bis 31.12.2027 · ab sofort zu haben
     </div>
   </section>
 
@@ -521,14 +579,13 @@
   <!-- XMAS-PARTY -->
   <section class="section" id="xmas">
     <div class="xmas-box">
-      <div class="xmas-eyebrow">Samstag, 5. Dezember 2026 · 19 Uhr</div>
-      <h3>Die <span class="red">KiezKarten-Benefit-Xmas-Party.</span></h3>
+      <div class="xmas-eyebrow">Das war der 5. Dezember 2026</div>
+      <h3>Der Kiez hat <span class="red">entschieden.</span></h3>
       <p>
-        Für alle KiezKarten-Fans: Am <b>5. Dezember ab 19 Uhr</b> feiern wir gemeinsam im
-        <b>Industriesalon</b> — mit Glühwein, Musik, einer <b>Versteigerung</b> und
-        KiezKultur-Überraschungen als Dankeschön fürs Mitmachen. An diesem Abend wird auch
-        <b>öffentlich entschieden, welche Projekte der Kiezfonds fördert</b>.
-        <a class="kk-link" href="kiezfonds.html">Zum Aufruf →</a>
+        Dreißig Menschen waren da, vierzehn davon mit einer KiezKarte. Die drei Bewerbungen
+        wurden vorgestellt, gemeinsam beraten und einstimmig beschlossen: <b>1.650 €</b> gehen
+        zurück in den Kiez. Dazu gab es ein Konzert mit Harfe und Gitarre und eine Versteigerung.
+        <a class="kk-link" href="kiezfonds.html">Zum Rückblick →</a>
       </p>
     </div>
   </section>
@@ -554,7 +611,7 @@
       <div class="vorteil v-gold">
         <div class="vk">100 % Schöneweide</div>
         <h3>Für die Betriebe vor Ort</h3>
-        <p>Dein Geld bleibt in Schöneweide und stärkt die Händler und Dienstleister direkt vor deiner Tür. Nutzbar bei allen Partnerbetrieben, die ganze Pilotphase bis 31.12.2026.</p>
+        <p>Dein Geld bleibt in Schöneweide und stärkt die Händler und Dienstleister direkt vor deiner Tür. Nutzbar bei allen Partnerbetrieben, das ganze Jahr bis 31.12.2027.</p>
       </div>
     </div>
   </section>
@@ -580,7 +637,7 @@
         <div class="dot">1</div>
         <div class="stext">
           <h3>Karte kaufen</h3>
-          <p><b>25 €</b> fürs Restjahr <span class="altpreis">49 €</span> — erhältlich beim <a class="kauflink" href="https://www.google.com/maps/search/?api=1&amp;query=WERK%20116%20Buchhandlung%20am%20K%C3%B6nigsplatz%20Berlin" target="_blank" rel="noopener">WERK 116</a>, im <a class="kauflink" href="https://www.google.com/maps/search/?api=1&amp;query=Industriesalon%20Sch%C3%B6neweide%20Berlin" target="_blank" rel="noopener">Industriesalon</a> und neu in der <a class="kauflink" href="https://www.google.com/maps/search/?api=1&amp;query=W%C3%BCrfelgasse%20Rathenaustra%C3%9Fe%20Berlin" target="_blank" rel="noopener">Würfelgasse</a>. Gültig bis 31.12.2026.</p>
+          <p><b>95 €</b> für das ganze Jahr 2027, erhältlich beim <a class="kauflink" href="https://www.google.com/maps/search/?api=1&amp;query=WERK%20116%20Buchhandlung%20am%20K%C3%B6nigsplatz%20Berlin" target="_blank" rel="noopener">WERK 116</a>, im <a class="kauflink" href="https://www.google.com/maps/search/?api=1&amp;query=Industriesalon%20Sch%C3%B6neweide%20Berlin" target="_blank" rel="noopener">Industriesalon</a> und neu in der <a class="kauflink" href="https://www.google.com/maps/search/?api=1&amp;query=W%C3%BCrfelgasse%20Rathenaustra%C3%9Fe%20Berlin" target="_blank" rel="noopener">Würfelgasse</a>. Gültig bis 31.12.2027.</p>
         </div>
       </div>
       <div class="step-row">
@@ -610,13 +667,14 @@
       im Stadtteil. Jede gekaufte Karte ist ein Beitrag dazu.
     </p>
     <p>
-      Jetzt startet die <b>Pilotphase über sechs Monate bis Ende 2026</b>. In dieser Zeit
-      sammeln wir Erfahrungen, gewinnen weitere Partnerbetriebe, lernen dazu und verbessern
-      das Angebot Schritt für Schritt. Jede und jeder kann sich mit eigenen Ideen beteiligen.
+      2026 war die <b>Pilotphase über sechs Monate</b>. Wir haben Erfahrungen gesammelt,
+      Partnerbetriebe gewonnen und das Angebot Schritt für Schritt verbessert.
+      <b>Ab 2027 läuft die Karte im Regelbetrieb.</b> Jede und jeder kann sich mit eigenen
+      Ideen beteiligen.
     </p>
     <p>
-      Alles geschieht <b>transparent und jederzeit nachvollziehbar</b>. Am Ende des Jahres
-      unterstützen wir erstmals Projekte und Initiativen aus dem Kiezfonds. Bei der Auswahl
+      Alles geschieht <b>transparent und jederzeit nachvollziehbar</b>. Am 5. Dezember 2026
+      haben wir erstmals Projekte und Initiativen aus dem Kiezfonds unterstützt. Bei der Auswahl
       folgen wir dem bewährten Vorbild der Berliner Kiezkassen: Die Entscheidungen fallen offen,
       in einer öffentlichen Veranstaltung.
     </p>
@@ -657,7 +715,7 @@
         <!-- Knoten Du -->
         <circle cx="300" cy="58" r="50" fill="#E9B340"></circle>
         <text x="300" y="52" font-size="17" font-weight="800" fill="#1A1A1A" text-anchor="middle">Du</text>
-        <text x="300" y="74" font-size="15" font-weight="800" fill="#1A1A1A" text-anchor="middle">25 €</text>
+        <text x="300" y="74" font-size="15" font-weight="800" fill="#1A1A1A" text-anchor="middle">95 €</text>
         <!-- Knoten Betriebe -->
         <circle cx="108" cy="300" r="56" fill="#D72E1F"></circle>
         <text x="108" y="295" font-size="14.5" font-weight="800" fill="#fff" text-anchor="middle">Lokale</text>
@@ -668,6 +726,26 @@
         <text x="492" y="313" font-size="14.5" font-weight="800" fill="#fff" text-anchor="middle">Kultur</text>
       </svg>
     </div>
+  </section>
+
+
+  <!-- FILM-ANKÜNDIGUNG -->
+  <section class="section" id="film">
+    <a class="fa fa-kino" href="film/">
+      <span class="fa-fenster">
+        <video autoplay muted loop playsinline preload="metadata" poster="clip/teaser_poster.jpg">
+          <source src="clip/teaser.mp4" type="video/mp4">
+        </video>
+        <img class="ersatz" src="clip/teaser_poster.jpg" alt="" style="display:none">
+        <span class="fa-dauer">3:11 Min.</span>
+      </span>
+      <span class="fa-unten">
+        <span class="fa-marke">Neu · Der Film</span>
+        <h3>Drei Minuten durch den Kiez.</h3>
+        <p>Alle einundzwanzig Betriebe, der Kiezfonds und die Karte 2027. Mit Musik vom Klangtrio.</p>
+        <span class="fa-knopf">Film ansehen →</span>
+      </span>
+    </a>
   </section>
 
   <!-- PARTNER -->
@@ -702,37 +780,38 @@
     <div class="eyebrow">Was aus deinem Beitrag wird</div>
     <h2>Konkret: <span class="red">Was kommt im Kiezfonds an?</span></h2>
     <p class="lede">
-      2026 ist ein Testlauf. Deshalb nennen wir keine feste Quote: Was nach den Kosten
-      der Karte übrig bleibt, geht in den Kiezfonds Schöneweide, und wir legen offen,
-      wie viel das ist. So könnte ein volles Jahr aussehen.
+      Was nach den Kosten der Karte übrig bleibt, geht in den Kiezfonds Schöneweide,
+      und wir legen offen, wie viel das ist. Keine Versprechen, sondern Zahlen.
+      So lief das erste Jahr.
     </p>
     <div class="geldbox-wrap">
       <div class="geldbox-row">
         <div class="geldbox-item">
-          <div class="num">≈ 2.500&nbsp;€</div>
-          <div class="cap">bei <b>200 verkauften Karten</b> in den Kiezfonds</div>
+          <div class="num">2.017,10&nbsp;€</div>
+          <div class="cap">kamen <b>2026 im Kiezfonds</b> zusammen</div>
         </div>
         <div class="geldbox-item">
-          <div class="num">≈ 6.000&nbsp;€</div>
-          <div class="cap">bei <b>500 verkauften Karten</b> in den Kiezfonds</div>
+          <div class="num">1.650&nbsp;€</div>
+          <div class="cap">gingen an <b>drei Projekte</b> im Kiez</div>
         </div>
       </div>
       <div class="geldbox-hint">
-        Pilotphase 2026, je 25 € pro Karte. Genug für eine Lange Nacht der Wilhelminenhofstraße
-        oder ein Freiluftkino am Spreeufer — finanziert aus dem Kiez für den Kiez.
+        Das war das Testjahr, mit einer Karte, die es erst ab Juli gab. Mit der
+        Jahreskarte 2027 wächst der Fonds. Genug für eine Lange Nacht der
+        Wilhelminenhofstraße oder ein Freiluftkino am Spreeufer, finanziert aus
+        dem Kiez für den Kiez.
       </div>
     </div>
 
     <div class="aufrufbox">
-      <span class="frist">Bewerbungsschluss: 3. Dezember 2026</span>
-      <h3>Der Kiezfonds vergibt <span class="red">mindestens 1.347,50 Euro.</span></h3>
+      <span class="frist">Entschieden am 5. Dezember 2026</span>
+      <h3>Der Kiezfonds hat <span class="red">1.650 Euro vergeben.</span></h3>
       <p>
-        An ein bis drei kulturelle Projekte in Nieder- und Oberschöneweide. Vergeben wird, was am
-        5. Dezember im Fonds liegt, es kann also noch mehr werden. Eine Seite Bewerbung genügt.
-        Entschieden wird öffentlich am <b>5. Dezember</b> im Industriesalon, von allen, die eine
-        KiezKarte haben.
+        An drei Projekte in Nieder- und Oberschöneweide, entschieden öffentlich im Industriesalon
+        von allen, die eine KiezKarte haben. Jede Summe wurde einstimmig beschlossen. Was
+        eingenommen und was ausgegeben wurde, legen wir im Rückblick offen.
       </p>
-      <a class="btn-kf" href="kiezfonds.html">Zum Aufruf und zum Verfahren →</a>
+      <a class="btn-kf" href="kiezfonds.html">Zum Rückblick: Projekte und Zahlen →</a>
     </div>
   </section>
 
@@ -759,13 +838,13 @@
       Seit dem <b>Brückenfest am 4. Juli 2026</b> gibt es die KiezKarte beim <a class="kauflink" href="https://www.google.com/maps/search/?api=1&amp;query=WERK%20116%20Buchhandlung%20am%20K%C3%B6nigsplatz%20Berlin" target="_blank" rel="noopener">WERK 116</a>,
       im <a class="kauflink" href="https://www.google.com/maps/search/?api=1&amp;query=Industriesalon%20Sch%C3%B6neweide%20Berlin" target="_blank" rel="noopener">Industriesalon</a>
       und neu in der <a class="kauflink" href="https://www.google.com/maps/search/?api=1&amp;query=W%C3%BCrfelgasse%20Rathenaustra%C3%9Fe%20Berlin" target="_blank" rel="noopener">Würfelgasse</a> in der Rathenaustraße.
-      Seit dem 2. November kostet sie fürs Restjahr nur noch <b>25 €</b> statt 49 €, gültig ist sie bis 31.12.2026.
+      Die Karte 2027 kostet <b>95 €</b> und gilt bis zum 31.12.2027.
     </p>
     <div class="cta-box">
       <div class="cta-box-text">
         <h3>Unter den ersten 500 sein</h3>
         <p>
-          Kein Monatsbeitrag — einmal 25 €, ein ganzes Kiezjahr. Alle Infos und die
+          Kein Monatsbeitrag, einmal 95 €, ein ganzes Kiezjahr. Alle Infos und die
           aktuelle Partnerliste hier auf der Seite.<br>
           <b>www.schoeneweider-kiezkarte.de</b>
         </p>
@@ -792,7 +871,7 @@
       </div>
       <div class="faq-item">
         <h3>Wie lange gilt die Karte?</h3>
-        <p>Seit dem <b>2. November 2026</b> kostet die Pilot-Karte <b>25 €</b> statt 49 € und gilt bis zum <b>31. Dezember 2026</b>. Kein Monatsbeitrag, keine laufenden Kosten.</p>
+        <p>Die Karte 2027 kostet <b>95 €</b> und gilt bis zum <b>31. Dezember 2027</b>. Kein Monatsbeitrag, keine laufenden Kosten.</p>
       </div>
       <div class="faq-item">
         <h3>Wie viel spare ich?</h3>
@@ -800,11 +879,11 @@
       </div>
       <div class="faq-item">
         <h3>Was passiert mit meinem Geld?</h3>
-        <p>Aus dem Kartenpreis werden zuerst die Kosten der Karte gedeckt, also Druck, Flyer und Website. Was übrig bleibt, geht in den <b>Kiezfonds Schöneweide</b>. 2026 ist ein Testlauf: Wir nennen deshalb keine feste Quote, sondern legen offen, was tatsächlich hereingekommen und was ausgegeben worden ist. In der Pilotphase wird zugleich erprobt, wie Koordination, Kommunikation und Organisation schlank bewältigt werden können. Die Trägerschaft liegt beim Industriesalon Schöneweide e.V. (gemeinnützig). Ab 2028 soll der Kiezfonds unabhängig werden.</p>
+        <p>Aus dem Kartenpreis werden zuerst die Kosten der Karte gedeckt, also Druck, Flyer und Website. Was übrig bleibt, geht in den <b>Kiezfonds Schöneweide</b>. Wir nennen keine feste Quote, sondern legen offen, was tatsächlich hereingekommen und was ausgegeben worden ist. Im Testjahr 2026 waren das 2.017,10 € im Fonds, davon 1.650 € an drei Projekte. Die Trägerschaft liegt beim Industriesalon Schöneweide e.V. (gemeinnützig). Ab 2028 soll der Kiezfonds unabhängig werden.</p>
       </div>
       <div class="faq-item">
         <h3>Wer entscheidet, welche Projekte gefördert werden?</h3>
-        <p>Am 5. Dezember 2026 werden erstmals aus dem <b>Kiezfonds</b> Initiativen und Projekte gefördert. Die Auswahl folgt dem Vorbild der <b>Berliner Kiezkassen</b>: offen und transparent, in einer öffentlichen Veranstaltung. Es stimmen alle ab, die eine KiezKarte haben, und die Partnerbetriebe; den Beschluss fasst der Vorstand des Industriesalons noch am selben Abend. <a class="kk-link" href="kiezfonds.html">Aufruf, Kriterien und Fristen →</a></p>
+        <p>Am 5. Dezember 2026 wurden erstmals aus dem <b>Kiezfonds</b> Initiativen und Projekte gefördert. Die Auswahl folgte dem Vorbild der <b>Berliner Kiezkassen</b>: offen und transparent, in einer öffentlichen Veranstaltung. Abgestimmt haben alle, die eine KiezKarte haben, und die Partnerbetriebe; den Beschluss fasste der Vorstand des Industriesalons noch am selben Abend. <a class="kk-link" href="kiezfonds.html">Die Projekte und die Zahlen →</a></p>
       </div>
       <div class="faq-item">
         <h3>Ich habe ein Geschäft — kann ich mitmachen?</h3>

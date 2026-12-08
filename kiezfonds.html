@@ -3,11 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kiezfonds Schöneweide — Jetzt bewerben bis 3. Dezember 2026</title>
-<meta name="description" content="Vergabeverfahren der KiezKarten-Gelder 2026: mindestens 1.347,50 Euro für kulturelle Projekte in Nieder- und Oberschöneweide. Bewerbungsschluss 3. Dezember, öffentliche Entscheidung am 5. Dezember im Industriesalon.">
-<meta property="og:title" content="Kiezfonds Schöneweide: Jetzt bewerben">
-<meta property="og:description" content="Mindestens 1.347,50 Euro für kulturelle Projekte im Kiez. Eine Seite Bewerbung, Frist 3. Dezember, öffentliche Entscheidung am 5. Dezember.">
+<title>Kiezfonds Schöneweide — Entschieden am 5. Dezember 2026</title>
+<meta name="description" content="Rückblick auf den 5. Dezember 2026: Welche Projekte der Kiezfonds Schöneweide fördert, was eingenommen und ausgegeben wurde, und wie es 2027 weitergeht.">
+<meta property="og:title" content="Kiezfonds Schöneweide: entschieden">
+<meta property="og:description" content="Die geförderten Projekte, die offenen Zahlen und der Ausblick auf 2027.">
 <meta property="og:type" content="website">
+<meta name="robots" content="noindex, nofollow">
 <style>
   *,*::before,*::after { margin:0; padding:0; box-sizing:border-box; }
 
@@ -459,16 +460,71 @@
   @media (max-width:640px){ .kf-schritt { grid-template-columns:1fr; gap:4px; } }
 </style>
 
+
+<style>
+  /* Rueckblick */
+  .platz { background:#FFF4D6; border:2px dashed #C9A227; border-radius:8px;
+    padding:6px 10px; color:#6B5200; font-weight:700; display:inline-block; }
+  .rb-projekt { background:#fff; border:1px solid var(--rule); border-radius:14px;
+    padding:24px 26px; margin-top:16px; }
+  .rb-projekt .betrag { font-family:inherit; font-size:34px; font-weight:800;
+    letter-spacing:-.03em; color:var(--red); line-height:1; }
+  .rb-projekt h3 { font-size:clamp(20px,3vw,27px); letter-spacing:-.02em; margin:8px 0 8px; }
+  .zahlen { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+    gap:14px; margin-top:16px; }
+  .zahl { background:#fff; border:1px solid var(--rule); border-radius:12px; padding:18px 20px; }
+  .zahl b { display:block; font-size:30px; font-weight:800; letter-spacing:-.03em; line-height:1.05; }
+  .zahl small { display:block; margin-top:8px; font-size:12px; font-weight:700;
+    letter-spacing:.14em; text-transform:uppercase; color:var(--ink-mute); }
+  .zahl.heraus { background:var(--ink-box); border-color:var(--ink-box); color:#fff; }
+  .zahl.heraus small { color:#C9C3B8; }
+  .fotos { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:14px; margin-top:16px; }
+  .foto { aspect-ratio:3/2; border-radius:12px; overflow:hidden; background:#EFE9DD;
+    display:flex; align-items:center; justify-content:center; border:1px solid var(--rule); }
+  .foto img { width:100%; height:100%; object-fit:cover; display:block; }
+  .beleg { margin-top:14px; padding-top:10px; border-top:1px solid var(--rule); }
+  .beleg .kf-wann, .beleg .kf-was b { font-size:14px; }
+  .beleg .kf-was span { font-size:14px; }
+</style>
+
+<style>
+ .rb-wer{font-size:13.5px;font-weight:600;letter-spacing:.02em;color:#8A8A8A;
+         margin:-4px 0 10px}
+ .kk-aufruf{margin:26px 0 22px;padding:26px 28px;border-radius:18px;background:#141414;color:#fff;
+            display:flex;gap:26px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+ .kk-aufruf-text{flex:1 1 380px}
+ .kk-aufruf-text b{display:block;font-size:23px;line-height:1.22;letter-spacing:-.02em;margin-bottom:9px}
+ .kk-aufruf-text span{display:block;font-size:15.5px;line-height:1.55;color:#D4D4D4}
+ .kk-aufruf-btn{flex:0 0 auto;background:#F5D800;color:#141414;font-weight:800;font-size:16px;
+                padding:15px 24px;border-radius:11px;text-decoration:none;white-space:nowrap}
+ .kk-aufruf-btn:hover{background:#fff}
+ @media (max-width:640px){ .kk-aufruf{padding:21px 20px} .kk-aufruf-text b{font-size:20px}
+                           .kk-aufruf-btn{width:100%;text-align:center} }
+</style>
 </head>
 <body>
 
+<!--
+  RUECKBLICK KIEZFONDS, gefuellt am 06.12.2026.
+  Geht am 6. oder 7. Dezember 2026 als kiezfonds.html live und ersetzt den Aufruf.
+
+  VORHER EINSETZEN, alles gelb markiert im Text:
+    1. Je gefoerdertes Projekt: Name, Betrag, zwei Saetze, wann man es im Kiez sieht
+    2. Die fuenf Zahlen: eingenommen, Kosten, im Fonds, ausgeschuettet, Rest
+    3. Zahl der Anwesenden und der Abstimmenden
+    4. Drei bis fuenf Fotos nach fest/fest-1.jpg bis fest-5.jpg
+    5. Termin des naechsten Aufrufs 2027
+  Danach im Text nach [[ suchen. Findet sich nichts mehr, ist die Seite fertig.
+-->
+
 <div class="holo"></div>
 
-<a class="preisband" href="#bewerben">
+<a class="preisband" href="#projekte">
   <span class="preisband-inner">
-    <span class="pb-marke">Aufruf</span>
-    <span class="pb-text">Bewerbungen für den Kiezfonds bis <b>3.&nbsp;Dezember&nbsp;2026</b>.</span>
-    <span class="pb-btn">So geht es →</span>
+    <span class="pb-marke">Entschieden</span>
+    <span class="pb-text">Am 5. Dezember hat der Kiez entschieden, welche Projekte gefördert werden.</span>
+    <span class="pb-btn">Die Projekte →</span>
   </span>
 </a>
 
@@ -485,60 +541,206 @@
   </header>
 
   <section class="section kf-hero">
-    <div class="eyebrow">Mehrwert Schöneweide · Vergabeverfahren 2026</div>
-    <h1>Euer Geld aus dem Kiez, <span class="red">für die Kultur im Kiez.</span></h1>
+    <div class="eyebrow">Mehrwert Schöneweide · Kiezfonds 2026</div>
+    <h1>Entschieden am <span class="red">5. Dezember 2026.</span></h1>
     <p class="sub">
-      Die Schöneweider KiezKarte ist 2026 ein Testlauf. Aus dem Kartenverkauf werden zuerst
-      die Kosten der Karte gedeckt. Was übrig bleibt, geht in den Kiezfonds und damit zurück
-      in den Kiez, in kulturelle Projekte in Nieder- und Oberschöneweide. Das Geld gehört den
-      Menschen, die es mit dem Kartenkauf ermöglicht haben, und es soll genau dort wirken,
-      wo es herkommt.
+      Die Schöneweider KiezKarte war 2026 ein Testlauf. Was nach den Kosten der Karte übrig
+      blieb, ist in den Kiezfonds gegangen und von dort zurück in den Kiez. Am Abend des
+      5. Dezember haben die Kartenbesitzerinnen und Kartenbesitzer und die Partnerbetriebe
+      im Industriesalon öffentlich entschieden, welche Projekte das Geld bekommen. Hier steht,
+      wer gefördert wird, was hereingekommen und was ausgegeben worden ist.
     </p>
-    <div class="kf-frist">Bewerbungsschluss: Donnerstag, 3. Dezember 2026</div>
+  </section>
+
+  <section class="section" id="projekte">
+    <div class="eyebrow">Was gefördert wird</div>
+    <h2>Die Projekte, <span class="red">die der Kiez gewählt hat.</span></h2>
+
+    <div class="rb-projekt">
+      <div class="betrag">600 €</div>
+      <h3>SchöneVibes Kollektiv e.&nbsp;V.</h3>
+      <div class="rb-wer">Eingereicht von Marco</div>
+      <p>Das Geld geht in die Honorare der Künstlerinnen und Künstler und in die Kinderbetreuung, damit beim Programm auch die Eltern zuhören können.</p>
+      <p style="margin-top:8px;color:var(--ink-soft)"><b>Zu sehen:</b> 2027. Wir berichten, sobald es losgeht.</p>
+    </div>
+
+    <div class="rb-projekt">
+      <div class="betrag">800 €</div>
+      <h3>Novilla-Garten-Renovierung</h3>
+      <div class="rb-wer">Eingereicht von Frauke, Moving Poets e. V.</div>
+      <p>Die Gartenmöbel der Novilla werden wieder aufgebaut. Das Geld ist für das Material, für Europaletten, Holzlasur und Schleifpapier. Repariert und gebaut wird ehrenamtlich, von den Moving Poets selbst.</p>
+      <p style="margin-top:8px;color:var(--ink-soft)"><b>Zu sehen:</b> 2027. Wir berichten, sobald es losgeht.</p>
+    </div>
+
+    <div class="rb-projekt">
+      <div class="betrag">250 €</div>
+      <h3>Familien- und Kiezflohmarkt an der „Alten Kita“</h3>
+      <div class="rb-wer">Eingereicht von Tobias</div>
+      <p>Der Flohmarkt ist beim ersten Kita-Flohmarkt in der Kita Nefeli entstanden und soll weitergehen.</p>
+      <p style="margin-top:8px;color:var(--ink-soft)"><b>Zu sehen:</b> 2027. Wir berichten, sobald es losgeht.</p>
+    </div>
+
+    <p style="margin-top:14px;color:var(--ink-soft)">
+      Beantragt waren 600&nbsp;€, 600&nbsp;€ und 250&nbsp;€, zusammen 1.450&nbsp;€.
+      Beschlossen wurden 1.650&nbsp;€.
+    </p>
+  </section>
+
+  <section class="section">
+    <div class="eyebrow">Offen gelegt</div>
+    <h2>Was hereinkam, <span class="red">was es kostete, was blieb.</span></h2>
+    <p class="sub">
+      Wir haben im Aufruf versprochen, keine feste Quote zu nennen, sondern die Zahlen.
+      Hier sind sie, Stand 5. Dezember 2026.
+    </p>
+    <div class="zahlen">
+      <div class="zahl"><b>1.389,10 €</b><small>aus dem Kartenverkauf, die Hälfte der Nettoeinnahmen</small></div>
+      <div class="zahl"><b>500 €</b><small>Sponsoring Unternehmerkreis Schöneweide</small></div>
+      <div class="zahl"><b>128 €</b><small>Spende</small></div>
+      <div class="zahl"><b>2.017,10 €</b><small>im Kiezfonds</small></div>
+      <div class="zahl heraus"><b>1.650 €</b><small>ausgeschüttet</small></div>
+      <div class="zahl"><b>367,10 €</b><small>bleibt im Fonds</small></div>
+    </div>
+    <p style="margin-top:14px;color:var(--ink-soft)">
+      Die Karte war bis zum 31. Dezember 2026 gültig. Was danach noch hereinkam, bleibt im
+      Fonds und wird 2027 vergeben.
+    </p>
   </section>
 
   <section class="section">
     <div class="kf-box">
-      <div class="kf-summe">1.347,50 €<small>liegen im Kiezfonds · Stand 19. November 2026</small></div>
-      <p style="margin-top:18px">
-        Vergeben wird, was am 5. Dezember im Fonds liegt. Es kann also mehr werden, denn die
-        Karte wird bis dahin weiter verkauft. Verteilt wird auf ein bis drei Projekte, je Projekt
-        höchstens 1.000 und mindestens 300 Euro. Was nicht vergeben wird, bleibt im Fonds.
-      </p>
-      <p style="margin-top:10px;color:var(--ink-soft)">
-        Weil es ein Testlauf ist, versprechen wir keine feste Quote. Wir sagen, was tatsächlich
-        da ist, und legen nach dem 5. Dezember offen, wie es zustande gekommen ist.
+      <div class="eyebrow">Wie entschieden wurde</div>
+      <h3>Öffentlich, im Saal, an einem Abend.</h3>
+      <p style="margin-top:12px">
+        Alle Bewerbungen wurden vorgestellt und gemeinsam beraten. Abgestimmt haben die
+        Besitzerinnen und Besitzer einer KiezKarte und die Partnerbetriebe.
+        <b>30 Menschen</b> waren an dem Abend da, <b>14</b> davon mit einer KiezKarte.
+        Jede der drei Summen wurde <b>einstimmig</b> beschlossen.
+        Das Ergebnis der Abstimmung war die Empfehlung an den Vorstand des Industriesalons,
+        der den Beschluss noch am selben Abend gefasst und öffentlich bekannt gegeben hat.
       </p>
     </div>
   </section>
 
-  <section class="section" id="bewerben">
-    <div class="eyebrow">Wer kann sich bewerben?</div>
-    <h2>Initiativen, Gruppen <span class="red">und Projekte.</span></h2>
-    <ol style="margin:14px 0 0 20px;display:grid;gap:10px">
-      <li>die in Nieder- oder Oberschöneweide aktiv sind und etwas für Nieder- und Oberschöneweide tun wollen,</li>
-      <li>die ein kulturelles Vorhaben verfolgen. Der Kiezfonds wird vom Industriesalon Schöneweide e.&nbsp;V. geführt, und der darf seine Mittel nur für seine Satzungszwecke einsetzen: die Förderung von Kunst und Kultur in Schöneweide,</li>
-      <li>die das Geld brauchen, weil es dafür keine andere Förderung gibt. Sagt uns einfach, ob ihr es woanders versucht habt und was dabei herauskam,</li>
-      <li>die bereit sind, das Geld innerhalb von neun Monaten nach der Entscheidung auszugeben und zu zeigen, was daraus geworden ist.</li>
-    </ol>
+  <section class="section">
+    <div class="eyebrow">Der Abend</div>
+    <h2>Die Benefit-Xmas-Party, <span class="red">5. Dezember 2026.</span></h2>
+    <div class="fotos">
+      <div class="foto"><img src="fest/fest-1.jpg" alt="Dirk Sarnoch erklärt vor der Leinwand den Kiezfonds"></div>
+      <div class="foto"><img src="fest/fest-2.jpg" alt="Frauke stellt am Mikrofon den Antrag der Moving Poets vor, dahinter die Zahlen des Kiezfonds"></div>
+      <div class="foto"><img src="fest/fest-3.jpg" alt="Sabine Raacke an der Harfe und Stephan Groß an der Gitarre spielen im Industriesalon"></div>
+      <div class="foto"><img src="fest/fest-4.jpg" alt="Gäste an einem der roten Tische hören zu"></div>
+    </div>
+    <p style="margin-top:12px;color:var(--ink-mute);font-size:14px">
+      Fotos: © Burmeister 2026
+    </p>
+  </section>
+
+  <section class="section">
+    <div class="eyebrow">Was an dem Abend sonst noch war</div>
+    <h2>Das Programm <span class="red">vom 5. Dezember.</span></h2>
+    <p class="sub">
+      Der Abend war mehr als die Vergabe. Hier steht, was gelaufen ist, damit auch die
+      nachlesen können, die nicht dabei waren.
+    </p>
+        <div class="kf-leiter" style="margin-top:18px">
+
+      <div class="kf-schritt">
+        <div class="kf-wann">zu Beginn</div>
+        <div class="kf-was"><b>Begrüßung und ein kurzer Rückblick auf die Entstehung</b><span>Wie aus den Jurypreisen der Futura Biennale 2025 die Schöneweider KiezKarte geworden ist. Klaus Burmeister.</span></div>
+      </div>
+
+      <div class="kf-schritt">
+        <div class="kf-wann">danach</div>
+        <div class="kf-was"><b>Kiezfondsbericht und Ausblick 2027</b><span>Was im Testjahr hereingekommen ist, was es gekostet hat und was 2027 anders wird. Dirk Sarnoch.</span></div>
+      </div>
+
+      <div class="kf-schritt">
+        <div class="kf-wann">danach</div>
+        <div class="kf-was"><b>Die drei Anträge und die Abstimmung</b><span>Jeder Antrag wurde vorgestellt und gemeinsam beraten, dann wurde abgestimmt. Dirk Sarnoch. <a class="kk-link" href="#projekte">Die Projekte →</a></span></div>
+      </div>
+
+      <div class="kf-schritt">
+        <div class="kf-wann">Pause</div>
+        <div class="kf-was"><b>Pause</b><span>&nbsp;</span></div>
+      </div>
+
+      <div class="kf-schritt">
+        <div class="kf-wann">danach</div>
+        <div class="kf-was"><b>Konzert</b><span>Das Klangtrio, an diesem Abend zu zweit: Sabine Raacke an der Harfe und Stephan Groß an der Gitarre. Zu dritt spielen sie mit Ralf Raacke am Didgeridoo.</span></div>
+      </div>
+
+      <div class="kf-schritt">
+        <div class="kf-wann">danach</div>
+        <div class="kf-was"><b>Versteigerung</b><span>[[Wie viele Werke, was kam zusammen, wohin ging der Erlös.]]</span></div>
+      </div>
+
+      <div class="kf-schritt">
+        <div class="kf-wann">zum Schluss</div>
+        <div class="kf-was"><b>Ausklang</b><span>&nbsp;</span></div>
+      </div>
+
+    </div>
+    <p style="margin-top:14px;color:var(--ink-soft)">
+      Der Abend ist anders gelaufen als das gedruckte Programm. Hier steht, was wirklich war.
+    </p>
   </section>
 
   <section class="section">
     <div class="kf-box">
-      <div class="eyebrow">Woran wir messen</div>
-      <h3>Drei Fragen, mehr nicht.</h3>
-      <ul class="kf-krit">
-        <li>Ist es im Kiez sichtbar und erlebbar?</li>
-        <li>Bringt es Menschen zusammen und beteiligt sie?</li>
-        <li>Macht es Schöneweide lebenswerter?</li>
-      </ul>
+      <div class="eyebrow">Die Musik</div>
+      <h3>Danke für das Abtauchen in faszinierende Klangwelten.</h3>
+      <p style="margin-top:12px">
+        An diesem Abend spielten <b>Sabine Raacke</b> an der Harfe und <b>Stephan Groß</b>
+        an der Gitarre, als <b>Klangtrio</b> zu zweit. Zu dritt sind sie mit Ralf Raacke
+        am Didgeridoo unterwegs. Der Mitschnitt vom 5. Dezember 2026 liegt unter unserem
+        <a class="kk-link" href="film/">Film über die KiezKarte</a>, mit freundlicher
+        Erlaubnis der beiden.
+        <a class="kk-link" href="https://www.instagram.com/stephanernstgross/" target="_blank" rel="noopener">Stephan Groß auf Instagram →</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="section manifest">
+    <div class="eyebrow">Wie es weitergeht</div>
+    <h2>2027 wird <span class="red">nicht mehr getestet.</span></h2>
+    <p class="sub">
+      Die KiezKarte 2027 ist da. Der nächste Aufruf für den Kiezfonds ist nach Ostern
+      geplant, den Termin geben wir im Newsletter bekannt. Diesmal mit Vorlauf, mit Frist
+      und mit einer öffentlichen Entscheidung.
+    </p>
+    <div class="kk-aufruf">
+      <div class="kk-aufruf-text">
+        <b>Der Kiez braucht uns. Hol dir die KiezKarte 2027.</b>
+        <span>Jede Karte füllt den Fonds für das nächste Jahr. Die Hälfte der Nettoeinnahmen
+        geht zurück in den Kiez, an Projekte, über die wieder öffentlich entschieden wird.
+        2026 waren es 1.650 € für drei Projekte. 2027 sollen es mehr werden.</span>
+      </div>
+      <a class="kk-aufruf-btn" href="index.html#kaufen">KiezKarte 2027 sichern →</a>
+    </div>
+    <a class="kf-zurueck" href="index.html">← Zur Schöneweider KiezKarte</a>
+  </section>
+
+  <section class="section">
+    <div class="kf-box">
+      <div class="eyebrow">Danke</div>
+      <h3>An die Partnerbetriebe.</h3>
+      <p style="margin-top:12px">
+        Einundzwanzig Betriebe in Nieder- und Oberschöneweide tragen die KiezKarte. Ohne ihre Rabatte gäbe es die Karte nicht, und ohne die Karte gäbe es
+        diesen Fonds nicht. <a class="kk-link" href="index.html#partner">Alle Partner ansehen →</a>
+      </p>
     </div>
   </section>
 
   <section class="section">
-    <div class="eyebrow">So läuft das Verfahren</div>
-    <h2>Von der Bewerbung <span class="red">bis zur Rechenschaft.</span></h2>
-    <div class="kf-leiter">
+    <div class="eyebrow">Zum Nachlesen</div>
+    <h2>Das Verfahren 2026 <span class="red">im Wortlaut.</span></h2>
+    <p class="sub">
+      So stand es im Aufruf, der am 19. November veröffentlicht wurde. Wir lassen es stehen,
+      damit nachvollziehbar bleibt, wonach entschieden wurde.
+    </p>
+    <div class="beleg">
+<div class="kf-leiter">
 
       <div class="kf-schritt">
         <div class="kf-wann">ab sofort</div>
@@ -576,18 +778,7 @@
       </div>
 
     </div>
-  </section>
-
-  <section class="section manifest">
-    <div class="eyebrow">Warum so einfach?</div>
-    <h2>Weil Kultur nicht <span class="red">auf Formulare warten darf.</span></h2>
-    <p class="sub">
-      Eine Seite Bewerbung, ein Abend Beraten, ein kurzer Nachweis, mehr braucht es nicht.
-      Die öffentliche Entscheidung und die Sichtbarkeit der Projekte sind dabei der beste
-      Schutz vor Missbrauch: Wer öffentlich gefördert wird, zeigt öffentlich, was aus dem
-      Geld geworden ist.
-    </p>
-    <a class="kf-zurueck" href="index.html">← Zurück zur Schöneweider KiezKarte</a>
+    </div>
   </section>
 
   <footer>
